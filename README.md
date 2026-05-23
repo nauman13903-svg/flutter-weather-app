@@ -67,7 +67,7 @@ The Flutter Weather App is a visually captivating and fully functional User Inte
 2. Clone the repository
 
    ```sh
-   git clone https://github.com/AbdQader/flutter_weather_app.git
+   https://github.com/nauman13903-svg/flutter-weather-app.git
    ```
 3. Install all the packages by running
    ```sh
